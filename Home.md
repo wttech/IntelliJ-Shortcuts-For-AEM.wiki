@@ -1,6 +1,6 @@
 # IntelliJ Shortcuts For AEM
 
-### Goal
+### Goals
 
 * Boost AEM components development
 * Integrate IntelliJ with AEM
