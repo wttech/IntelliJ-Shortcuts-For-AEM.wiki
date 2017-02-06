@@ -18,6 +18,6 @@ IntelliJ Shortcuts For AEM are deplyed to IntelliJ IDEA Plugins repository. It m
 
 ### Features
 
-Version 1.0.1
-Create Sling Folder operation
-Create AEM Component operation
+**Version 1.0.1**
+* Create Sling Folder operation
+* Create AEM Component operation
